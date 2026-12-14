@@ -26,3 +26,7 @@ games, of which 7,017 reached the turn cap.
 확인할 수 있습니다.
 
 TileMind is an independent fan research project for The Battle of Polytopia.
+
+## Related project
+
+[Superhuman Polytopia Bot](https://github.com/kevinz917/superhuman-polytopia-bot)
