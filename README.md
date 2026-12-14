@@ -3,7 +3,7 @@
 The first TileMind release contains 1v1 tribe matchup matrices and score charts
 for **Polytopia v123**. It covers Dryland, Continents, Lakes, and Water World.
 
-Download `TileMind-v0.1.0.zip` from the [release](https://github.com/yhs0602/TileMind/releases/tag/v0.1.0),
+Download `TileMind-v0.1.1.zip` from the [release](https://github.com/yhs0602/TileMind/releases/tag/v0.1.1),
 unzip it, and open `index.html` in a browser. The reports work offline.
 
 | Self-play policy | 14×14 | 30×30 |
@@ -25,7 +25,15 @@ games, of which 7,017 reached the turn cap.
 행·열 평균과 상성 표를 볼 수 있습니다. 각 페이지에서 상한율과 시드 수를
 확인할 수 있습니다.
 
-TileMind is an independent fan research project for The Battle of Polytopia.
+## Affiliation
+
+TileMind is an independent fan research project. TileMind and its maintainer
+are unaffiliated with Midjiwan AB, the developer and publisher of The Battle
+of Polytopia. The tribe icons are from The Battle of Polytopia.
+
+TileMind는 독립 팬 연구 프로젝트입니다. TileMind와 제작자는
+The Battle of Polytopia의 개발·배급사인 Midjiwan AB와 제휴 관계가
+없습니다. 부족 아이콘은 The Battle of Polytopia의 게임 이미지입니다.
 
 ## Related project
 
